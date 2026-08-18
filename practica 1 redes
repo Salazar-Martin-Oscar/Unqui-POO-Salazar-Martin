@@ -1,0 +1,61 @@
+-p.1
+Ancho de banda alto y latencia alta
+-television satelital
+
+ancho de banda bajo y latencia baja
+-red de conexion de hojar 100 mbs
+
+-p.2
+Son necesarios tener una perdida de paquetes baja y un jitter bajo
+
+-p.3
+20 ms
+
+-p.4
+1-Sencillez
+2-Modularidad
+
+-p.5
+No, no es un ejemplo de protocolo multiples capas semejante al modelo osi
+
+-p.6
+Si, si es un ejemplo de un semejante protocolo osi de multiples capas
+
+servicio generico.
+Cancilleria
+Of. trad
+of. criptografica
+of. comunicacion
+
+los protocolos serian 
+Informacion entre cancilleres
+Idioma entre of. trad
+Mensaje codificado 
+Transmision
+
+-p.7
+la diferencia principal son:
+El canal orientado a conexcion establece el canal antes de enviar la informacion mientras que 
+el canal no orientado envia los datos sin establacer el canal ocasionando que se puedan perder los datos
+
+-p.8
+La negociacion seria decidir los parametros a usar. 
+Un ejemplo seria la calidad de un video de youtube. Desde el servidor viene una
+calidad automatica pero yo puedo elegir si quiero una mayor o menor.
+
+-p.9
+En el caso de que la mayoria de las enviadas no se dañen la transmision es eficiente ya que no
+tiene que reenviar tramas.
+
+En el caso de que la mayoria de las enviadas se dañe la transmision es ineficiente
+ya que se satura de tramas que tiene que reenviar.
+
+-p.10
+Las tramas encapsulan los paquetes ya que agarran el paquete y le agregan sus propios parametros
+
+-p.11
+
+
+
+-p.15
+Las bombas minimas necesarias serian 3 para dejar una red con 3 nods apartada
