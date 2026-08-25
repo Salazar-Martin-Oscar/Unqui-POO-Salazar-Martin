@@ -59,3 +59,44 @@ Las tramas encapsulan los paquetes ya que agarran el paquete y le agregan sus pr
 
 -p.15
 Las bombas minimas necesarias serian 3 para dejar una red con 3 nods apartada
+
+-p.16
+La primera estrategia limita los paquetes mientras que la segunda estrategia no tiene ningun limite al respecto
+
+-p.17
+
+HACER CALCULOS
+
+-p.18
+
+
+
+
+-p.20
+
+Ventaja
+ *Reduccion de costos y competencia
+ *Interoperabilidad pudiendo conectarse de cualquier red mientras cumpla los estandares
+
+Desventaja
+ * Evolucion lenta
+ * Rigidez
+
+
+-p.31
+
+fdp unicast oac
+hdp broadcast osc
+sp multicast osc
+fdp multicast osc
+sp unicast osc
+sp multicast osc
+hdp multicast oac
+sp unicast oac
+
+
+
+
+
+
+
